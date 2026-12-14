@@ -26,6 +26,7 @@ plugins:
   - bsmu.vision.plugins.tools.manager.ViewerToolManagerPlugin
   - bsmu.vision.plugins.tools.hand.HandToolPlugin
   - bsmu.vision.plugins.tools.wsi_smart_brush.WsiSmartBrushToolPlugin
+  - bsmu.macula.plugins.tools.crop.CropToolPlugin
 #  - bsmu.vision.plugins.tools.pointer.PointerToolPlugin
 #  - bsmu.vision.plugins.tools.polyline.PolylineToolPlugin
 
